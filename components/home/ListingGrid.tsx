@@ -13,4 +13,4 @@ export const ListingGrid = ({ listings }: { listings: Listing[] }) => {
       ))}
     </div>
   );
-};
+}; 

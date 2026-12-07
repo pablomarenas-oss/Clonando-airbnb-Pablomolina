@@ -8,8 +8,8 @@ import { Navbar } from "@/components/shared/Navbar";
 const RoomPage = () => (
   <>
     <Navbar />
-    <main className="mx-auto max-w-4xl space-y-4 px-4 py-4">
-      <Link href="/catalog" className="inline-block text-sm font-medium underline">
+    <main className="mx-auto max-w-4xl px-4 pb-28 md:space-y-4 md:py-4">
+      <Link href="/catalog" className="hidden text-sm font-medium underline md:inline-block">
         ← Volver al catálogo
       </Link>
       {/* Suspense: Next 16 lo exige al leer la URL desde un componente cliente */}

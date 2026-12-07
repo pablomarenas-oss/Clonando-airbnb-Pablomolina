@@ -6,18 +6,20 @@ interface CategoryFilterProps {
 }
 
 export const CategoryFilter = ({ active, onSelect }: CategoryFilterProps) => (
-  <div className="flex gap-6 overflow-x-auto pb-2">
+  <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-2">
     {categories.map((category) => (
       <button
         key={category.id}
         type="button"
         aria-pressed={active === category.id}
         onClick={() => onSelect(category.id)}
-        className={`flex shrink-0 flex-col items-center border-b-2 pb-2 text-xs ${
-          active === category.id ? "border-black font-semibold text-black" : "border-transparent text-gray-500"
+        className={`flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 text-sm ${
+          active === category.id
+            ? "border-gray-300 bg-gray-100 font-semibold text-black shadow-inner"
+            : "border-gray-200 text-gray-700"
         }`}
       >
-        <span className="text-2xl">{category.icon}</span>
+        <span className="text-lg">{category.icon}</span>
         {category.label}
       </button>
     ))}
